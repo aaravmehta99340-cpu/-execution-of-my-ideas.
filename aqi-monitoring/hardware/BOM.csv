@@ -1,0 +1,10 @@
+Item,Part Name,Specification,Quantity,Power Rail,Connection
+1,Microcontroller,Arduino Uno (ATmega328P),1,USB 5V or 9V Battery on VIN,Central Controller
+2,Gas Sensor,MQ-135 Air Quality Sensor Module (4-pin),1,5V Rail,VCC->5V; GND->GND; AO->A0
+3,Display,0.96-inch OLED Display (I2C SSD1306 128x64),1,5V Rail,VCC->5V; GND->GND; SDA->A4; SCL->A5
+4,OK Status LED,5mm Green LED,1,5V Digital GPIO,Long leg (+)->220 ohm->D2; Short leg (-)->GND
+5,Average Status LED,5mm Yellow or Orange LED,1,5V Digital GPIO,Long leg (+)->220 ohm->D3; Short leg (-)->GND
+6,Severe Status LED,5mm Red LED,1,5V Digital GPIO,Long leg (+)->220 ohm->D4; Short leg (-)->GND
+7,Current Limiting Resistors,220 ohm 1/4W Carbon Film Resistors,3,LED Series,1 per LED between Arduino pin and LED (+)
+8,Prototyping & Wiring,Breadboard + Zero PCB + M-M/M-F Jumper Wires,1 set,Power & Signals,Breadboard first then Zero PCB
+9,Portable Power (Optional),9V Battery + Barrel Jack or Clip,1,VIN Rail,9V+->VIN or Barrel Jack; 9V-->GND

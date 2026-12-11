@@ -1,0 +1,11 @@
+Item,Part Name,Specification,Quantity,Power Rail,Connection
+1,Microcontroller,Arduino Uno (ATmega328P),1,USB 5V or External Supply,Central Controller
+2,Water Container,Transparent Cylindrical Container (~20 cm tall with lid),1,Mechanical,Holds water for visual verification
+3,Ultrasonic Sensor,HC-SR04 Ultrasonic Distance Sensor (4-pin),1,5V Rail,VCC->5V; GND->GND; TRIG->D9; ECHO->D10
+4,Display,0.96-inch OLED Display (I2C SSD1306 128x64),1,5V Rail,VCC->5V; GND->GND; SDA->A4; SCL->A5
+5,Low Level LED,5mm Green LED,1,5V Digital GPIO,Long leg (+)->220 ohm->D2; Short leg (-)->GND
+6,Half-Full LED,5mm Yellow LED,1,5V Digital GPIO,Long leg (+)->220 ohm->D3; Short leg (-)->GND
+7,Near Full LED,5mm Orange LED,1,5V Digital GPIO,Long leg (+)->220 ohm->D4; Short leg (-)->GND
+8,Full Tank LED,5mm Red LED,1,5V Digital GPIO,Long leg (+)->220 ohm->D5; Short leg (-)->GND
+9,Current Limiting Resistors,220 ohm 1/4W Carbon Film Resistors,4,LED Series,1 per LED between Arduino pin and LED (+)
+10,Prototyping & Wiring,Breadboard + Zero PCB + M-M/M-F Jumper Wires,1 set,Power & Signals,Keep electronics dry outside the tank

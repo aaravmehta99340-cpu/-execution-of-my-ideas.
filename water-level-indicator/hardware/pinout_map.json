@@ -1,0 +1,48 @@
+{
+  "project": "smart_water_level_indicator",
+  "board": "arduino_uno",
+  "serial_baud": 9600,
+  "tank_height_cm": 20.0,
+  "ultrasonic_hcsr04": {
+    "pins": {
+      "VCC": "5V",
+      "GND": "GND",
+      "TRIG": 9,
+      "ECHO": 10
+    },
+    "thresholds_water_cm": {
+      "low_level": 5.0,
+      "half_full": 10.0,
+      "near_full": 15.0,
+      "full_tank": 18.0
+    }
+  },
+  "oled_i2c_ssd1306": {
+    "i2c_address": "0x3C",
+    "resolution": "128x64",
+    "pins": {
+      "VCC": "5V",
+      "GND": "GND",
+      "SDA": "A4",
+      "SCL": "A5"
+    }
+  },
+  "gauge_leds": {
+    "green_low": {
+      "digital_pin": 2,
+      "resistor_ohms": 220
+    },
+    "yellow_half": {
+      "digital_pin": 3,
+      "resistor_ohms": 220
+    },
+    "orange_near_full": {
+      "digital_pin": 4,
+      "resistor_ohms": 220
+    },
+    "red_full": {
+      "digital_pin": 5,
+      "resistor_ohms": 220
+    }
+  }
+}

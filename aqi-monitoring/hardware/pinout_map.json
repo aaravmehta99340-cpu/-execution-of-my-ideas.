@@ -1,0 +1,41 @@
+{
+  "project": "smart_aqi_monitoring_system",
+  "board": "arduino_uno",
+  "serial_baud": 9600,
+  "mq135_sensor": {
+    "pins": {
+      "VCC": "5V",
+      "GND": "GND",
+      "AO": "A0",
+      "DO": "unused"
+    },
+    "thresholds_ppm": {
+      "ok_max": 400,
+      "average_max": 1000
+    }
+  },
+  "oled_i2c_ssd1306": {
+    "i2c_address": "0x3C",
+    "resolution": "128x64",
+    "pins": {
+      "VCC": "5V",
+      "GND": "GND",
+      "SDA": "A4",
+      "SCL": "A5"
+    }
+  },
+  "status_leds": {
+    "green_ok": {
+      "digital_pin": 2,
+      "resistor_ohms": 220
+    },
+    "yellow_average": {
+      "digital_pin": 3,
+      "resistor_ohms": 220
+    },
+    "red_severe": {
+      "digital_pin": 4,
+      "resistor_ohms": 220
+    }
+  }
+}
